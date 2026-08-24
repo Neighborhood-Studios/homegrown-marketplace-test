@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&amp;family=Figtree:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<title>The Homegrown Marketplace — Every acquisition should come with a growth plan</title>
+<meta property="og:url" content="https://neighborhood-studios.github.io/homegrown-marketplace-test/">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Homegrown Marketplace — every acquisition should come with a growth plan.">
+<meta name="twitter:image:alt" content="Homegrown Marketplace — every acquisition should come with a growth plan.">
+<meta name="theme-color" content="#0B4534">
+<link rel="canonical" href="https://neighborhood-studios.github.io/homegrown-marketplace-test/">
+<meta name="description" content="Profitable multi-location businesses for sale, each pre-underwritten for up to $2M in Homegrown expansion capital. Close on the business, then open location +1 within months.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Homegrown Marketplace">
+<meta property="og:title" content="The Homegrown Marketplace — Every acquisition should come with a growth plan">
+<meta property="og:description" content="Profitable multi-location businesses for sale, each pre-underwritten for up to $2M in Homegrown expansion capital. Close on the business, then open location +1 within months.">
+<meta property="og:image" content="https://neighborhood-studios.github.io/homegrown-marketplace-test/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Homegrown Marketplace — Every acquisition should come with a growth plan">
+<meta name="twitter:description" content="Profitable multi-location businesses for sale, each pre-underwritten for up to $2M in Homegrown expansion capital.">
+<meta name="twitter:image" content="https://neighborhood-studios.github.io/homegrown-marketplace-test/og-image.png">
+<style>
+html,body{margin:0;padding:0;background:#F7F4EC;color:#0B4534;font-family:'Figtree',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#0B4534;text-decoration:none}a:hover{color:#1AAE63}
+::selection{background:#20C070;color:#04281C}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+summary::-webkit-details-marker{display:none}
+</style>
+</helmet>
+
+<sc-if value="{{ isLanding }}" hint-placeholder-val="{{ true }}">
+<div style="animation:fadeUp .45s ease both">
+  <div style="background:#062E22;color:#BFE8CF;font-size:13.5px;text-align:center;padding:10px 16px;letter-spacing:.01em">New — the Homegrown <span>{{ productName }}</span>: buy a business that comes with its next location funded.&nbsp;&nbsp;<a onClick="{{ goMarket }}" style="color:#20C070;font-weight:700;cursor:pointer">Browse listings →</a></div>
+
+  <div style="max-width:1180px;margin:0 auto;padding:20px 28px;display:flex;align-items:center;justify-content:space-between;gap:24px">
+    <div style="display:flex;align-items:center;gap:12px;cursor:pointer" onClick="{{ goHome }}">
+      <sc-if value="{{ logoReady }}" hint-placeholder-val="{{ false }}"><img src="{{ logo }}" alt="Homegrown" style="height:26px;width:auto;display:block"></sc-if>
+      <sc-if value="{{ logoMissing }}" hint-placeholder-val="{{ true }}"><span style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:24px;color:#20C070;letter-spacing:-.01em">Homegrown</span></sc-if>
+      <span style="background:#0B4534;color:#EDF7F0;font-size:11px;font-weight:700;letter-spacing:.14em;padding:5px 10px;border-radius:999px;text-transform:uppercase">{{ productName }}</span>
+    </div>
+    <div style="display:flex;align-items:center;gap:28px;font-size:15px;font-weight:600">
+      <a onClick="{{ goHow }}" style="cursor:pointer">How it works</a>
+      <a onClick="{{ goWhy }}" style="cursor:pointer">Why Homegrown</a>
+      <a onClick="{{ goSellers }}" style="cursor:pointer">For sellers</a>
+      <a onClick="{{ goMarket }}" style="cursor:pointer;background:#20C070;color:#04281C;padding:12px 22px;border-radius:999px;font-weight:700;box-shadow:0 6px 18px rgba(32,192,112,.35)" style-hover="background:#1AAE63;color:#04281C;transform:translateY(-1px)">Browse businesses →</a>
+    </div>
+  </div>
+
+  <div style="max-width:1180px;margin:0 auto;padding:56px 28px 88px;display:grid;grid-template-columns:1.04fr .96fr;gap:56px;align-items:center">
+    <div>
+      <div style="font-size:12.5px;font-weight:800;letter-spacing:.18em;color:#159A5B;text-transform:uppercase;margin-bottom:18px">The Homegrown {{ productName }}</div>
+      <h1 style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:clamp(42px,4.6vw,60px);line-height:1.04;letter-spacing:-.015em;margin:0 0 22px">Every acquisition should come with a <span style="color:#0F8A50">growth plan.</span></h1>
+      <p style="font-size:18px;line-height:1.65;color:#3E5E52;margin:0 0 30px;max-width:52ch;text-wrap:pretty">Profitable multi-location businesses for sale — each one pre-underwritten by Homegrown for up to $2M in expansion capital. Close on the business, then open location&nbsp;+1 within months. No personal guarantees, no dilution, no 90-day bank slog.</p>
+      <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap">
+        <a onClick="{{ goMarket }}" style="cursor:pointer;background:#20C070;color:#04281C;padding:17px 30px;border-radius:999px;font-weight:800;font-size:17px;box-shadow:0 10px 26px rgba(32,192,112,.4)" style-hover="background:#1AAE63;color:#04281C;transform:translateY(-2px)">Browse businesses to buy →</a>
+        <a onClick="{{ goHow }}" style="cursor:pointer;font-weight:700;font-size:16px;border-bottom:2px solid #BCD8C6;padding-bottom:2px">How it works</a>
+      </div>
+      <div style="margin-top:34px;display:flex;gap:26px;flex-wrap:wrap;font-size:14px;color:#5A7568;font-weight:600">
+        <span><span style="color:#0B4534;font-weight:800">{{ listingCount }} live listings</span> · illustrative</span>
+        <span><span style="color:#0B4534;font-weight:800">{{ totalRevStr }}</span> combined revenue</span>
+        <span><span style="color:#0B4534;font-weight:800">every one</span> pre-underwritten</span>
+      </div>
+    </div>
+    <div style="position:relative">
+      <sc-if value="{{ showVideo }}" hint-placeholder-val="{{ false }}">
+        <video src="https://framerusercontent.com/assets/OeueZ5PuOG3dJnEoEq4WNhdXym8.mp4" muted autoplay loop playsinline style="width:100%;height:480px;object-fit:cover;border-radius:26px;display:block;background:#0B4534;box-shadow:0 30px 60px rgba(11,69,52,.25)"></video>
+      </sc-if>
+      <sc-if value="{{ showHeroImg }}" hint-placeholder-val="{{ true }}">
+        <img src="hero-main-street.jpg" alt="Main street storefronts" style="width:100%;height:480px;object-fit:cover;object-position:30% center;border-radius:26px;display:block;background:#0B4534;box-shadow:0 30px 60px rgba(11,69,52,.25)">
+      </sc-if>
+      <div style="position:absolute;top:-14px;left:-14px;background:#FFFFFF;border-radius:999px;padding:10px 16px;font-size:13px;font-weight:800;color:#0B4534;box-shadow:0 10px 24px rgba(11,69,52,.18);display:flex;align-items:center;gap:8px"><span style="width:9px;height:9px;border-radius:50%;background:#20C070;animation:pulse 1.6s ease infinite"></span>Pre-underwritten for +1</div>
+      <div onClick="{{ heroFeat.open }}" style="cursor:pointer;position:absolute;left:22px;right:22px;bottom:-26px;background:#FFFFFF;border-radius:18px;box-shadow:0 20px 44px rgba(11,69,52,.22);padding:14px 16px;display:flex;align-items:center;gap:14px" style-hover="transform:translateY(-3px);box-shadow:0 26px 50px rgba(11,69,52,.28)">
+        <div style="width:56px;height:56px;border-radius:12px;flex:none;background-color:#E7E1D2;background-image:url({{ heroFeat.img }});background-size:cover;background-position:center"></div>
+        <div style="flex:1;min-width:0">
+          <div style="font-weight:800;font-size:15px">{{ heroFeat.name }}</div>
+          <div style="font-size:12.5px;color:#5A7568;font-weight:600">{{ heroFeat.metaShort }}</div>
+        </div>
+        <div style="text-align:right">
+          <div style="font-size:11.5px;color:#5A7568;font-weight:700">ASKING <span style="color:#0B4534;font-family:'Quicksand',sans-serif;font-size:15px">{{ heroFeat.askFmt }}</span></div>
+          <div style="font-size:12px;color:#0F8A50;font-weight:800;background:#E4F6EA;border-radius:8px;padding:3px 8px;margin-top:3px">+1 location → {{ heroFeat.plusFmt }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:#0B4534">
+    <div style="max-width:1180px;margin:0 auto;padding:30px 28px;display:flex;flex-wrap:wrap;gap:36px;justify-content:space-between">
+      <sc-for list="{{ statBand }}" as="s" hint-placeholder-count="4">
+        <div style="min-width:150px"><div style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:27px;color:#20C070">{{ s.v }}</div><div style="font-size:13px;color:#9CCDB4;font-weight:600;margin-top:2px">{{ s.k }}</div></div>
+      </sc-for>
+    </div>
+  </div>
+
+  <div id="why" style="max-width:1180px;margin:0 auto;padding:92px 28px 40px">
+    <div style="text-align:center;max-width:720px;margin:0 auto 46px">
+      <div style="font-size:12.5px;font-weight:800;letter-spacing:.18em;color:#159A5B;text-transform:uppercase;margin-bottom:14px">Why buy here</div>
+      <h2 style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:clamp(32px,3.4vw,44px);line-height:1.1;margin:0 0 16px;letter-spacing:-.01em">The same business is worth more in your hands.</h2>
+      <p style="font-size:17px;line-height:1.6;color:#3E5E52;margin:0;text-wrap:pretty">Traditional marketplaces sell you a business as it performs today. Every listing here has already cleared Homegrown's expansion underwriting — so you're buying the business <em>and</em> its funded next location.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch">
+      <div style="background:#FFFFFF;border:1px solid #E4DDCB;border-radius:22px;padding:34px 34px 30px">
+        <div style="font-weight:800;font-size:18px;margin-bottom:4px;color:#5A7568">A typical marketplace</div>
+        <div style="font-size:13px;color:#8A9A8E;font-weight:600;margin-bottom:22px">BizBuySell, Baton, brokers…</div>
+        <div style="display:flex;flex-direction:column;gap:15px">
+          <sc-for list="{{ compareLeft }}" as="r" hint-placeholder-count="4">
+            <div style="display:flex;gap:12px;font-size:15.5px;line-height:1.5;color:#5A7568"><span style="color:#B9B2A0;font-weight:800;flex:none">—</span><span>{{ r }}</span></div>
+          </sc-for>
+        </div>
+      </div>
+      <div style="background:#0B4534;border-radius:22px;padding:34px 34px 30px;color:#EDF7F0;box-shadow:0 24px 50px rgba(11,69,52,.28)">
+        <div style="font-weight:800;font-size:18px;margin-bottom:4px;color:#FFFFFF">The Homegrown {{ productName }}</div>
+        <div style="font-size:13px;color:#7FB998;font-weight:600;margin-bottom:22px">Built for buyers who plan to grow</div>
+        <div style="display:flex;flex-direction:column;gap:15px">
+          <sc-for list="{{ compareRight }}" as="r" hint-placeholder-count="4">
+            <div style="display:flex;gap:12px;font-size:15.5px;line-height:1.5;color:#D7EDDD"><span style="color:#20C070;font-weight:800;flex:none">✓</span><span>{{ r }}</span></div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="how" style="max-width:1180px;margin:0 auto;padding:80px 28px">
+    <div style="font-size:12.5px;font-weight:800;letter-spacing:.18em;color:#159A5B;text-transform:uppercase;margin-bottom:14px">How it works</div>
+    <h2 style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:clamp(30px,3vw,40px);margin:0 0 40px;letter-spacing:-.01em">Four steps from browsing to your grand opening.</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px">
+      <sc-for list="{{ steps }}" as="st" hint-placeholder-count="4">
+        <div style="background:#FFFFFF;border:1px solid #E4DDCB;border-radius:20px;padding:26px 24px">
+          <div style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:40px;color:#20C070;margin-bottom:12px">{{ st.n }}</div>
+          <div style="font-weight:800;font-size:17px;margin-bottom:8px">{{ st.t }}</div>
+          <div style="font-size:14.5px;line-height:1.55;color:#4A685C">{{ st.d }}</div>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+
+  <div style="background:#EFEAE0">
+    <div style="max-width:1180px;margin:0 auto;padding:80px 28px">
+      <div style="display:grid;grid-template-columns:.9fr 1.1fr;gap:52px;align-items:center">
+        <div>
+          <div style="font-size:12.5px;font-weight:800;letter-spacing:.18em;color:#159A5B;text-transform:uppercase;margin-bottom:14px">The math</div>
+          <h2 style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:clamp(30px,3vw,40px);line-height:1.1;margin:0 0 16px;letter-spacing:-.01em">Same price. One more location.</h2>
+          <p style="font-size:16.5px;line-height:1.65;color:#3E5E52;margin:0 0 18px;text-wrap:pretty">Take {{ heroFeat.name }}: {{ heroFeat.askFmt }} buys its {{ heroFeat.locWord }} locations anywhere. Buy it here, and Homegrown funds the buildout for the next one — repaid from revenue, not from your equity or a second mortgage.</p>
+          <p style="font-size:16.5px;line-height:1.65;color:#3E5E52;margin:0">Day one, you own a business on a funded growth path — worth <span style="font-weight:800;color:#0B4534">{{ heroFeat.plusFmt }}</span> pro-forma instead of {{ heroFeat.askFmt }}.</p>
+        </div>
+        <div style="background:#FFFFFF;border-radius:24px;padding:36px;box-shadow:0 18px 44px rgba(11,69,52,.12)">
+          <div style="font-size:13px;font-weight:700;color:#5A7568;margin-bottom:10px">ANY MARKETPLACE</div>
+          <div style="background:#E7E1D2;border-radius:14px;height:58px;width:72%;display:flex;align-items:center;padding:0 18px;font-weight:800;color:#5A7568;font-size:15px">{{ heroFeat.askFmt }} · {{ heroFeat.locWord }} locations</div>
+          <div style="font-size:13px;font-weight:700;color:#5A7568;margin:26px 0 10px">ON HOMEGROWN</div>
+          <div style="display:flex;width:100%;height:58px;border-radius:14px;overflow:hidden">
+            <div style="background:#0B4534;width:72%;display:flex;align-items:center;padding:0 18px;font-weight:800;color:#EDF7F0;font-size:15px">{{ heroFeat.askFmt }} · same {{ heroFeat.locWord }} locations</div>
+            <div style="background:#20C070;flex:1;display:flex;align-items:center;justify-content:center;font-weight:800;color:#04281C;font-size:14px;text-align:center">+ location {{ heroFeat.nextNum }}</div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:16px;border-top:1px dashed #DDD5C2">
+            <span style="font-size:14px;color:#5A7568;font-weight:600">Day-one pro-forma value</span>
+            <span style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:24px;color:#0F8A50">{{ heroFeat.plusFmt }} <span style="font-size:15px">({{ heroFeat.upliftPctFmt }})</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="max-width:1180px;margin:0 auto;padding:84px 28px 30px">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:30px;flex-wrap:wrap">
+      <h2 style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:clamp(28px,2.8vw,38px);margin:0;letter-spacing:-.01em">Fresh on the marketplace</h2>
+      <a onClick="{{ goMarket }}" style="cursor:pointer;font-weight:800;font-size:16px;color:#0F8A50">View all {{ listingCount }} listings →</a>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px">
+      <sc-for list="{{ featured }}" as="l" hint-placeholder-count="3">
+        <div onClick="{{ l.open }}" style="cursor:pointer;background:#FFFFFF;border:1px solid #E4DDCB;border-radius:20px;overflow:hidden;transition:transform .18s ease,box-shadow .18s ease" style-hover="transform:translateY(-4px);box-shadow:0 22px 44px rgba(11,69,52,.16)">
+          <div style="position:relative;height:190px">
+            <img src="{{ l.img }}" alt="{{ l.name }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;background:#E7E1D2">
+            <span style="position:absolute;top:12px;left:12px;background:rgba(247,244,236,.94);border-radius:999px;padding:5px 11px;font-size:11.5px;font-weight:800;color:#0B4534">{{ l.type }}</span>
+            <span style="position:absolute;top:12px;right:12px;background:#20C070;border-radius:999px;padding:5px 11px;font-size:11px;font-weight:800;color:#04281C;letter-spacing:.04em">✓ +1 READY</span>
+          </div>
+          <div style="padding:18px 18px 16px">
+            <div style="font-weight:800;font-size:17.5px">{{ l.name }}</div>
+            <div style="font-size:13.5px;color:#5A7568;font-weight:600;margin-top:3px">{{ l.meta }}</div>
+            <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:14px;padding-top:13px;border-top:1px solid #EEE8D9">
+              <div><div style="font-size:10.5px;font-weight:800;letter-spacing:.1em;color:#8A9A8E">ASKING</div><div style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:21px">{{ l.askFmt }}</div></div>
+              <div style="background:#E4F6EA;border-radius:10px;padding:6px 10px;text-align:right"><div style="font-size:10.5px;font-weight:800;letter-spacing:.08em;color:#157A47">+1 VALUE</div><div style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:18px;color:#0F8A50">{{ l.plusFmt }}</div></div>
+            </div>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+
+  <div id="sellers" style="max-width:1180px;margin:0 auto;padding:60px 28px">
+    <div style="background:#0B4534;border-radius:28px;padding:56px;display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;box-shadow:0 30px 60px rgba(11,69,52,.3)">
+      <div>
+        <div style="font-size:12.5px;font-weight:800;letter-spacing:.18em;color:#20C070;text-transform:uppercase;margin-bottom:14px">For sellers</div>
+        <h2 style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:clamp(28px,3vw,40px);line-height:1.12;margin:0 0 16px;color:#FFFFFF;letter-spacing:-.01em">Selling a multi-location business? Buyers pay more for growth they can fund.</h2>
+        <p style="font-size:16.5px;line-height:1.65;color:#BCE3CC;margin:0;text-wrap:pretty">You built something that's designed to keep growing. List it where every buyer sees the next location — and has the capital to open it. 2+ locations, 3+ years operating, profitable.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <a href="mailto:support@joinhomegrown.com?subject=Listing%20my%20business%20on%20the%20Homegrown%20Marketplace" style="background:#20C070;color:#04281C;padding:17px 28px;border-radius:999px;font-weight:800;font-size:16.5px;text-align:center;box-shadow:0 10px 26px rgba(32,192,112,.35)" style-hover="background:#1AAE63;color:#04281C;transform:translateY(-2px)">Talk to us about listing →</a>
+        <a href="https://app.joinhomegrown.com/pre-qual" target="_blank" style="border:2px solid #2C6B52;color:#EDF7F0;padding:15px 28px;border-radius:999px;font-weight:700;font-size:16px;text-align:center" style-hover="border-color:#20C070;color:#FFFFFF">See if your business qualifies</a>
+        <div style="font-size:12.5px;color:#7FA891;text-align:center">Free to list during the pilot · success fee at closing</div>
+      </div>
+    </div>
+  </div>
+
+  <div style="max-width:760px;margin:0 auto;padding:70px 28px 40px">
+    <h2 style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:clamp(28px,2.8vw,36px);margin:0 0 28px;text-align:center;letter-spacing:-.01em">Questions, answered.</h2>
+    <div style="display:flex;flex-direction:column">
+      <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="4">
+        <details style="border-bottom:1px solid #E4DDCB;padding:4px 2px">
+          <summary style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-weight:700;font-size:17px">{{ f.q }}<span style="color:#20C070;font-weight:800;font-size:22px;flex:none">+</span></summary>
+          <p style="margin:0 0 20px;font-size:15.5px;line-height:1.65;color:#3E5E52;max-width:60ch">{{ f.a }}</p>
+        </details>
+      </sc-for>
+    </div>
+  </div>
+
+  <div style="text-align:center;padding:60px 28px 96px">
+    <h2 style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:clamp(32px,3.4vw,46px);margin:0 0 14px;letter-spacing:-.015em">Ready to buy your next chapter?</h2>
+    <p style="font-size:17px;color:#3E5E52;margin:0 0 30px">{{ listingCount }} businesses. Every one ready to grow the day you take the keys.</p>
+    <a onClick="{{ goMarket }}" style="cursor:pointer;display:inline-block;background:#20C070;color:#04281C;padding:18px 34px;border-radius:999px;font-weight:800;font-size:18px;box-shadow:0 12px 30px rgba(32,192,112,.4)" style-hover="background:#1AAE63;color:#04281C;transform:translateY(-2px)">Browse businesses to buy →</a>
+  </div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isMarket }}" hint-placeholder-val="{{ false }}">
+<div style="animation:fadeUp .35s ease both">
+  <div style="position:sticky;top:0;z-index:50;background:rgba(247,244,236,.92);backdrop-filter:blur(10px);border-bottom:1px solid #E4DDCB">
+    <div style="max-width:1240px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px">
+      <div style="display:flex;align-items:center;gap:12px;cursor:pointer" onClick="{{ goHome }}">
+        <sc-if value="{{ logoReady }}" hint-placeholder-val="{{ false }}"><img src="{{ logo }}" alt="Homegrown" style="height:22px;width:auto;display:block"></sc-if>
+        <sc-if value="{{ logoMissing }}" hint-placeholder-val="{{ true }}"><span style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:21px;color:#20C070">Homegrown</span></sc-if>
+        <span style="background:#0B4534;color:#EDF7F0;font-size:10px;font-weight:700;letter-spacing:.14em;padding:4px 9px;border-radius:999px;text-transform:uppercase">{{ productName }}</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:22px;font-size:14.5px;font-weight:600">
+        <a onClick="{{ goHome }}" style="cursor:pointer">How it works</a>
+        <a href="https://app.joinhomegrown.com/pre-qual" target="_blank" style="background:#20C070;color:#04281C;padding:10px 18px;border-radius:999px;font-weight:700" style-hover="background:#1AAE63;color:#04281C">Get pre-qualified</a>
+      </div>
+    </div>
+  </div>
+
+  <div style="max-width:1240px;margin:0 auto;padding:44px 28px 10px">
+    <h1 style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:clamp(34px,3.4vw,46px);margin:0 0 10px;letter-spacing:-.015em">Businesses for sale</h1>
+    <p style="font-size:16.5px;color:#3E5E52;margin:0 0 26px;max-width:64ch">Every listing is a profitable, multi-location operation — pre-underwritten for up to $2M of Homegrown expansion capital, so the next location is funded before you even make an offer.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+      <sc-for list="{{ filters }}" as="f" hint-placeholder-count="5">
+        <button onClick="{{ f.onClick }}" style="{{ f.style }}" style-hover="border-color:#20C070">{{ f.label }}</button>
+      </sc-for>
+    </div>
+    <div style="font-size:13.5px;color:#8A9A8E;font-weight:600;margin-top:18px">{{ countLine }}</div>
+  </div>
+
+  <div style="max-width:1240px;margin:0 auto;padding:22px 28px 70px;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:26px">
+    <sc-for list="{{ visibleListings }}" as="l" hint-placeholder-count="6">
+      <div onClick="{{ l.open }}" style="cursor:pointer;background:#FFFFFF;border:1px solid #E4DDCB;border-radius:20px;overflow:hidden;transition:transform .18s ease,box-shadow .18s ease" style-hover="transform:translateY(-4px);box-shadow:0 22px 44px rgba(11,69,52,.16)">
+        <div style="position:relative;height:200px">
+          <img src="{{ l.img }}" alt="{{ l.name }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;background:#E7E1D2">
+          <span style="position:absolute;top:12px;left:12px;background:rgba(247,244,236,.94);border-radius:999px;padding:5px 11px;font-size:11.5px;font-weight:800;color:#0B4534">{{ l.type }}</span>
+          <span style="position:absolute;top:12px;right:12px;background:#20C070;border-radius:999px;padding:5px 11px;font-size:11px;font-weight:800;color:#04281C;letter-spacing:.04em">✓ +1 READY</span>
+        </div>
+        <div style="padding:18px 18px 16px">
+          <div style="font-weight:800;font-size:17.5px">{{ l.name }}</div>
+          <div style="font-size:13.5px;color:#5A7568;font-weight:600;margin-top:3px">{{ l.meta }}</div>
+          <div style="display:flex;gap:22px;margin-top:13px">
+            <div><div style="font-size:10.5px;font-weight:800;letter-spacing:.1em;color:#8A9A8E">REVENUE (TTM)</div><div style="font-weight:800;font-size:15px;margin-top:1px">{{ l.revFmt }}</div></div>
+            <div><div style="font-size:10.5px;font-weight:800;letter-spacing:.1em;color:#8A9A8E">SDE</div><div style="font-weight:800;font-size:15px;margin-top:1px">{{ l.sdeFmt }}</div></div>
+            <div><div style="font-size:10.5px;font-weight:800;letter-spacing:.1em;color:#8A9A8E">LOCATIONS</div><div style="font-weight:800;font-size:15px;margin-top:1px">{{ l.loc }}</div></div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:14px;padding-top:13px;border-top:1px solid #EEE8D9">
+            <div><div style="font-size:10.5px;font-weight:800;letter-spacing:.1em;color:#8A9A8E">ASKING</div><div style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:22px">{{ l.askFmt }}</div></div>
+            <sc-if value="{{ showUplift }}" hint-placeholder-val="{{ true }}">
+              <div style="background:#E4F6EA;border-radius:10px;padding:6px 10px;text-align:right"><div style="font-size:10.5px;font-weight:800;letter-spacing:.08em;color:#157A47">+1 VALUE</div><div style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:19px;color:#0F8A50">{{ l.plusFmt }}</div></div>
+            </sc-if>
+          </div>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+  <div style="text-align:center;padding:0 28px 60px;font-size:12.5px;color:#8A9A8E">All listings are illustrative examples for this concept preview.</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isDetail }}" hint-placeholder-val="{{ false }}">
+<div style="animation:fadeUp .35s ease both">
+  <div style="position:sticky;top:0;z-index:50;background:rgba(247,244,236,.92);backdrop-filter:blur(10px);border-bottom:1px solid #E4DDCB">
+    <div style="max-width:1240px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px">
+      <div style="display:flex;align-items:center;gap:20px">
+        <div style="display:flex;align-items:center;gap:12px;cursor:pointer" onClick="{{ goHome }}">
+          <sc-if value="{{ logoReady }}" hint-placeholder-val="{{ false }}"><img src="{{ logo }}" alt="Homegrown" style="height:22px;width:auto;display:block"></sc-if>
+          <sc-if value="{{ logoMissing }}" hint-placeholder-val="{{ true }}"><span style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:21px;color:#20C070">Homegrown</span></sc-if>
+          <span style="background:#0B4534;color:#EDF7F0;font-size:10px;font-weight:700;letter-spacing:.14em;padding:4px 9px;border-radius:999px;text-transform:uppercase">{{ productName }}</span>
+        </div>
+        <a onClick="{{ goMarket }}" style="cursor:pointer;font-weight:700;font-size:14.5px;color:#0F8A50">← All businesses</a>
+      </div>
+      <div style="font-size:13px;font-weight:700;color:#8A9A8E;letter-spacing:.08em">LISTING {{ cur.code }}</div>
+    </div>
+  </div>
+
+  <div style="max-width:1240px;margin:0 auto;padding:36px 28px 20px;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:start">
+    <div>
+      <div style="position:relative">
+        <div role="img" aria-label="{{ cur.name }}" style="width:100%;height:440px;border-radius:24px;background-color:#E7E1D2;background-image:url({{ cur.img }});background-size:cover;background-position:center;box-shadow:0 24px 50px rgba(11,69,52,.18)"></div>
+        <span style="position:absolute;top:16px;left:16px;background:rgba(247,244,236,.94);border-radius:999px;padding:6px 13px;font-size:12px;font-weight:800;color:#0B4534">{{ cur.cat }}</span>
+        <span style="position:absolute;top:16px;right:16px;background:#20C070;border-radius:999px;padding:6px 13px;font-size:11.5px;font-weight:800;color:#04281C;letter-spacing:.04em">✓ PRE-UNDERWRITTEN FOR +1</span>
+      </div>
+      <div style="margin-top:26px;background:#FFFFFF;border:1px solid #E4DDCB;border-radius:20px;padding:26px 28px">
+        <div style="font-weight:800;font-size:16px;margin-bottom:10px">About this business</div>
+        <p style="margin:0;font-size:15.5px;line-height:1.7;color:#3E5E52">{{ cur.blurb }}</p>
+        <div style="margin-top:18px;padding-top:16px;border-top:1px dashed #E4DDCB;display:flex;gap:10px;align-items:flex-start">
+          <span style="background:#E4F6EA;color:#0F8A50;font-weight:800;font-size:11px;border-radius:8px;padding:4px 8px;flex:none;letter-spacing:.06em">GROWTH NOTE</span>
+          <span style="font-size:14.5px;line-height:1.6;color:#3E5E52">{{ cur.growthNote }}</span>
+        </div>
+      </div>
+      <div style="margin-top:22px;background:#FFFFFF;border:1px solid #E4DDCB;border-radius:20px;padding:26px 28px">
+        <div style="font-weight:800;font-size:16px;margin-bottom:14px">What Homegrown pre-underwrote</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px 22px">
+          <sc-for list="{{ checks }}" as="c" hint-placeholder-count="6">
+            <div style="display:flex;gap:10px;font-size:14.5px;line-height:1.5;color:#3E5E52"><span style="color:#20C070;font-weight:800;flex:none">✓</span><span>{{ c }}</span></div>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <h1 style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:clamp(32px,3vw,42px);margin:0 0 8px;letter-spacing:-.015em;line-height:1.06">{{ cur.name }}</h1>
+      <div style="font-size:15.5px;color:#5A7568;font-weight:600;margin-bottom:22px">{{ cur.metaLong }}</div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:26px">
+        <sc-for list="{{ stats }}" as="s" hint-placeholder-count="6">
+          <div style="background:#FFFFFF;border:1px solid #E4DDCB;border-radius:14px;padding:13px 14px"><div style="font-size:10.5px;font-weight:800;letter-spacing:.09em;color:#8A9A8E">{{ s.k }}</div><div style="font-weight:800;font-size:18px;margin-top:3px">{{ s.v }}</div></div>
+        </sc-for>
+      </div>
+
+      <div style="font-size:12.5px;font-weight:800;letter-spacing:.16em;color:#159A5B;text-transform:uppercase;margin-bottom:12px">Two ways to buy</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:stretch">
+        <div onClick="{{ setAsis }}" style="cursor:pointer;border-radius:18px;padding:18px;background:#FFFFFF;transition:all .15s ease;{{ planAsisStyle }}">
+          <div style="font-size:11.5px;font-weight:800;letter-spacing:.1em;color:#5A7568">BUY AS-IS</div>
+          <div style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:31px;margin:6px 0 4px">{{ cur.askFmt }}</div>
+          <div style="font-size:13px;color:#5A7568;font-weight:600">Asking price · {{ cur.locWord }} locations as they run today</div>
+        </div>
+        <div onClick="{{ setPlus }}" style="cursor:pointer;border-radius:18px;padding:18px;background:#0B4534;color:#FFFFFF;position:relative;transition:all .15s ease;{{ planPlusStyle }}">
+          <span style="position:absolute;top:-11px;right:12px;background:#20C070;color:#04281C;font-size:10px;font-weight:800;letter-spacing:.08em;padding:4px 10px;border-radius:999px">WITH HOMEGROWN</span>
+          <div style="font-size:11.5px;font-weight:800;letter-spacing:.1em;color:#7FD9A6">BUY + ADD LOCATION {{ cur.nextNum }}</div>
+          <div style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:31px;margin:6px 0 4px;color:#20C070">{{ cur.plusFmt }}</div>
+          <div style="font-size:13px;color:#BCE3CC;font-weight:600">Day-one pro-forma value · {{ cur.upliftPctFmt }} vs. asking</div>
+        </div>
+      </div>
+
+      <div style="margin-top:16px;border-radius:18px;border:1px solid #DCEEDF;padding:22px 22px 18px;{{ mathPanelStyle }}">
+        <div style="font-weight:800;font-size:15px;margin-bottom:6px">{{ mathTitle }}</div>
+        <div style="font-size:13.5px;color:#5A7568;line-height:1.5;margin-bottom:10px">{{ mathSub }}</div>
+        <div>
+          <sc-for list="{{ mathRows }}" as="r" hint-placeholder-count="5">
+            <div style="display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px dashed #D8E7DA;font-size:14.5px"><span style="color:#43604F">{{ r.k }}</span><span style="font-weight:800;{{ r.vStyle }}">{{ r.v }}</span></div>
+          </sc-for>
+        </div>
+        <div style="font-size:12.5px;color:#6B8577;line-height:1.55;margin-top:12px">{{ mathNote }}</div>
+        <div style="display:flex;gap:12px;margin-top:16px;flex-wrap:wrap">
+          <a href="https://app.joinhomegrown.com/pre-qual" target="_blank" style="flex:1;min-width:200px;text-align:center;background:#20C070;color:#04281C;padding:15px 22px;border-radius:999px;font-weight:800;font-size:15.5px;box-shadow:0 8px 22px rgba(32,192,112,.35)" style-hover="background:#1AAE63;color:#04281C;transform:translateY(-2px)">Get pre-qualified to buy →</a>
+          <a href="{{ cur.mail }}" style="text-align:center;border:2px solid #CDE3D2;color:#0B4534;padding:13px 20px;border-radius:999px;font-weight:700;font-size:15px" style-hover="border-color:#20C070">Ask about this listing</a>
+        </div>
+      </div>
+      <div style="font-size:12px;color:#8A9A8E;line-height:1.5;margin-top:12px">Pro-forma value is illustrative: TTM SDE plus estimated year-one SDE of the new location, at the listing's implied multiple. Subject to full underwriting.</div>
+    </div>
+  </div>
+
+  <div style="background:#EFEAE0;margin-top:44px">
+    <div style="max-width:1240px;margin:0 auto;padding:56px 28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px">
+      <div style="background:#FFFFFF;border-radius:20px;padding:26px 26px 22px;border:1px solid #E4DDCB">
+        <div style="font-weight:800;font-size:16px;margin-bottom:18px">Revenue trend</div>
+        <div style="display:flex;align-items:flex-end;gap:18px;height:150px">
+          <sc-for list="{{ bars }}" as="b" hint-placeholder-count="3">
+            <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;gap:8px">
+              <div style="font-size:13px;font-weight:800;text-align:center;color:#0B4534">{{ b.v }}</div>
+              <div style="border-radius:10px 10px 4px 4px;{{ b.style }}"></div>
+              <div style="font-size:12px;font-weight:700;text-align:center;color:#8A9A8E">{{ b.y }}</div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      <div style="background:#FFFFFF;border-radius:20px;padding:26px 26px 22px;border:1px solid #E4DDCB">
+        <div style="font-weight:800;font-size:16px;margin-bottom:14px">Locations</div>
+        <div>
+          <sc-for list="{{ units }}" as="u" hint-placeholder-count="3">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:14px;padding:11px 0;border-bottom:1px dashed #E9E2D1">
+              <div><div style="font-weight:800;font-size:14.5px">{{ u.name }}</div><div style="font-size:12px;color:#8A9A8E;font-weight:600">Opened {{ u.opened }}</div></div>
+              <div style="font-weight:800;font-size:14.5px">{{ u.rev }}</div>
+            </div>
+          </sc-for>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0 2px">
+            <div><div style="font-weight:800;font-size:14.5px;color:#0F8A50">Location {{ cur.nextNum }} — funded by Homegrown</div><div style="font-size:12px;color:#8A9A8E;font-weight:600">Opens in ~{{ cur.openMo }} months</div></div>
+            <div style="font-weight:800;font-size:14.5px;color:#0F8A50">{{ cur.buildFmt }} advance</div>
+          </div>
+        </div>
+      </div>
+      <div style="background:#0B4534;border-radius:20px;padding:26px;color:#EDF7F0">
+        <div style="font-weight:800;font-size:16px;margin-bottom:14px;color:#FFFFFF">The +1 playbook</div>
+        <div style="display:flex;flex-direction:column;gap:13px;font-size:14.5px;line-height:1.55;color:#D7EDDD">
+          <div style="display:flex;gap:10px"><span style="color:#20C070;font-weight:800;flex:none">1.</span><span>Close on {{ cur.name }} — the expansion capital is attached to the deal, not to a new application.</span></div>
+          <div style="display:flex;gap:10px"><span style="color:#20C070;font-weight:800;flex:none">2.</span><span>Homegrown advances up to {{ cur.buildFmt }} for buildout, FF&amp;E, and TI on the next site.</span></div>
+          <div style="display:flex;gap:10px"><span style="color:#20C070;font-weight:800;flex:none">3.</span><span>Repay 1–6% of monthly revenue to a fixed cap over 2–4 years. No PGs, no equity, no daily debits.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="text-align:center;padding:70px 28px">
+    <h2 style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:clamp(28px,2.8vw,38px);margin:0 0 12px;letter-spacing:-.01em">Keep browsing — {{ moreCount }} more like this one.</h2>
+    <a onClick="{{ goMarket }}" style="cursor:pointer;display:inline-block;background:#20C070;color:#04281C;padding:16px 30px;border-radius:999px;font-weight:800;font-size:16.5px;box-shadow:0 10px 26px rgba(32,192,112,.4);margin-top:10px" style-hover="background:#1AAE63;color:#04281C;transform:translateY(-2px)">Back to all businesses →</a>
+  </div>
+</div>
+</sc-if>
+
+<div style="background:#062E22;background-image:url('https://framerusercontent.com/images/sb2f8erUADmNxbqEhD4rervuO0.png?width=1600');background-size:cover;background-position:center">
+  <div style="max-width:1180px;margin:0 auto;padding:60px 28px 40px">
+    <div style="display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;align-items:flex-start">
+      <div>
+        <div style="display:flex;align-items:center;gap:12px;cursor:pointer" onClick="{{ goHome }}">
+          <sc-if value="{{ logoReady }}" hint-placeholder-val="{{ false }}"><img src="{{ logo }}" alt="Homegrown" style="height:24px;width:auto;display:block"></sc-if>
+          <sc-if value="{{ logoMissing }}" hint-placeholder-val="{{ true }}"><span style="font-family:'Quicksand',sans-serif;font-weight:700;font-size:22px;color:#20C070">Homegrown</span></sc-if>
+          <span style="background:#20C070;color:#04281C;font-size:10px;font-weight:800;letter-spacing:.14em;padding:4px 9px;border-radius:999px;text-transform:uppercase">{{ productName }}</span>
+        </div>
+        <div style="color:#7FA891;font-size:14px;margin-top:14px;font-weight:600">Made with soul in Atlanta</div>
+      </div>
+      <div style="display:flex;gap:64px;flex-wrap:wrap">
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:14.5px">
+          <div style="color:#5F8672;font-weight:800;font-size:12px;letter-spacing:.12em;margin-bottom:2px">MARKETPLACE</div>
+          <a onClick="{{ goMarket }}" style="color:#C9E4D2;cursor:pointer">Browse listings</a>
+          <a onClick="{{ goHome }}" style="color:#C9E4D2;cursor:pointer">How it works</a>
+          <a onClick="{{ goSellers }}" style="color:#C9E4D2;cursor:pointer">For sellers</a>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:14.5px">
+          <div style="color:#5F8672;font-weight:800;font-size:12px;letter-spacing:.12em;margin-bottom:2px">HOMEGROWN</div>
+          <a href="https://joinhomegrown.com" target="_blank" style="color:#C9E4D2">joinhomegrown.com</a>
+          <a href="https://joinhomegrown.com/products/expansion" target="_blank" style="color:#C9E4D2">Expansion financing</a>
+          <a href="https://joinhomegrown.com/products/bridge" target="_blank" style="color:#C9E4D2">TI Bridge</a>
+          <a href="https://app.joinhomegrown.com/pre-qual" target="_blank" style="color:#C9E4D2">Get pre-qualified</a>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px;font-size:14.5px">
+          <div style="color:#5F8672;font-weight:800;font-size:12px;letter-spacing:.12em;margin-bottom:2px">LEGAL</div>
+          <a href="https://joinhomegrown.com/terms-of-use" target="_blank" style="color:#C9E4D2">Terms of use</a>
+          <a href="https://joinhomegrown.com/privacy-policy" target="_blank" style="color:#C9E4D2">Privacy policy</a>
+        </div>
+      </div>
+    </div>
+    <div style="border-top:1px solid #123D2E;margin-top:44px;padding-top:24px;font-size:12px;line-height:1.6;color:#5F8672">
+      Concept preview. All listings, businesses, names, photos, and figures shown are illustrative examples — not actual offerings, valuations, or commitments. Expansion capital is subject to full underwriting review. This is not an offer to sell securities or a solicitation of an offer to buy securities. ©2026 Homegrown Financing Inc. and Homegrown Management LLC · 1 Concourse Pkwy Ste 800, Atlanta, GA 30328
+    </div>
+  </div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;productName&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;Marketplace&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Brand&quot;}, &quot;heroVideo&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: false, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Landing hero&quot;}, &quot;showUpliftOnCards&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Marketplace&quot;}}">
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { view: 'landing', id: null, filter: 'All', plan: 'plus', logo: null };
+    const CATS = ['Food & Beverage', 'Health & Wellness', 'Auto & Services', 'Retail & Specialty'];
+    const U = (id) => 'https://images.unsplash.com/photo-' + id + '?auto=format&fit=crop&w=1500&q=70';
+    // [name, catIdx, type, unsplashId, city, st, locations, revK, sdePct, mult, buildK, openMo, founded, employees, blurb, growthNote]
+    const D = [
+      ['Marlow & Finch Coffee', 0, 'Coffee & roastery', '1501339847302-ac426a4a7cbb', 'Charlotte', 'NC', 3, 2850, .215, 3.2, 425, 6, 2016, 42, 'Third-wave coffee with a cult following across three Charlotte neighborhoods. In-house roasting supplies all units plus a growing wholesale book.', 'The roastery already has capacity for two more cafés; a South End landlord pipeline is scouted.'],
+      ['Golden Hour Espresso', 0, 'Drive-thru espresso', '1453614512568-c4024d13c247', 'Austin', 'TX', 2, 1750, .24, 3.0, 375, 5, 2019, 22, 'Drive-thru espresso format with 4-minute average ticket times and morning lines around the block at both stands.', 'Small pads, fast permits, proven playbook — this format is built to repeat.'],
+      ['Blue Door Café', 0, 'All-day café', '1554118811-1e0d58224f24', 'Savannah', 'GA', 3, 2600, .20, 3.1, 450, 6, 2014, 38, 'All-day café and bakery beloved by locals and tourists alike — 4.9 stars across 3,100 reviews and a decade of steady comps.', 'A tourist-corridor lease is already identified for the next opening.'],
+      ['Hole Truth Donuts', 0, 'Donut shop', '1551024601-bec78aea704b', 'Nashville', 'TN', 3, 2300, .23, 3.1, 400, 5, 2015, 31, 'Scratch-made donuts and kolaches that sell out by 11am on weekends. Catering revenue smooths weekday volume.', 'An East Nashville site is identified and existing oven capacity already supports it.'],
+      ['Hearthside Bakery', 0, 'Bakery-café', '1517433670267-08bbd4be890f', 'Greenville', 'SC', 2, 1900, .20, 2.9, 475, 6, 2012, 26, 'Neighborhood bakery-café with wedding and wholesale programs layered on top of strong retail.', 'Wholesale accounts in two adjacent suburbs are begging for a closer storefront.'],
+      ['Flour & Fig Bread Co.', 0, 'Bread bakery', '1509440159596-0249088772ff', 'Asheville', 'NC', 2, 1650, .19, 2.8, 425, 6, 2013, 21, 'Naturally-leavened bread bakery with farmers-market roots, two brick-and-mortar shops, and a loyal subscription base.', 'Production kitchen runs one shift — a third retail door doubles output without new equipment.'],
+      ['Red Brick Pizza Works', 0, 'Detroit-style pizza', '1574071318508-1cdbab80d002', 'Birmingham', 'AL', 4, 4100, .21, 3.3, 550, 7, 2011, 58, 'Detroit-style pizza across four metro locations — ranked #1 pizza on every local delivery app.', 'Delivery heat maps show an underserved corridor between units two and three.'],
+      ['Stack City Smashburgers', 0, 'Fast-casual burgers', '1568901346375-23c9450c58cd', 'Dallas', 'TX', 3, 3300, .22, 3.2, 600, 7, 2017, 49, 'Fast-casual smashburger concept with drive-thru economics and a licensing inquiry list it can\u2019t service.', 'Site selection model is dialed: every unit hit month-five breakeven or better.'],
+      ['Calle Verde Taqueria', 0, 'Taqueria', '1565299585323-38d6b0865b47', 'Phoenix', 'AZ', 4, 3700, .22, 3.3, 525, 6, 2010, 54, 'Family-recipe taqueria with four locations, each cash-flowing from month five or earlier.', 'Commissary kitchen was sized for six units — two more doors ride on existing overhead.'],
+      ['Sundae Social Creamery', 0, 'Ice cream', '1501443762994-82bd5dace89a', 'Charleston', 'SC', 3, 2050, .24, 3.1, 400, 5, 2016, 24, 'Small-batch ice cream with lines out the door eight months a year and strong wholesale to local restaurants.', 'Beach-town seasonality pairs perfectly with an inland, year-round fourth scoop shop.'],
+      ['Greenhouse Juice Bar', 0, 'Juice & smoothies', '1610970881699-44a5587cabec', 'Miami', 'FL', 3, 2250, .21, 3.0, 350, 5, 2018, 27, 'Cold-pressed juice and smoothie bars inside three high-traffic fitness corridors.', 'Two gym-anchored retail spaces have offered below-market rents to bring the brand in.'],
+      ['Harvest Bowl Kitchen', 0, 'Fast-casual bowls', '1546069901-ba9599a7e63c', 'Raleigh', 'NC', 2, 1800, .20, 3.0, 450, 6, 2019, 23, 'Fast-casual bowls with a 38% digital mix and corporate catering contracts across the Research Triangle.', 'Catering demand from Durham already covers a third of a new unit\u2019s model.'],
+      ['Corner Deli Provisions', 0, 'Deli & butcher', '1509722747041-616f39b57569', 'Louisville', 'KY', 2, 1700, .19, 2.8, 400, 6, 2009, 19, 'Old-school deli counters with new-school margins — the butcher program drives $22 average tickets.', 'A fifteen-year brand in a growing metro; east-side residents drive 20 minutes to shop here.'],
+      ['Smoke & Oak BBQ', 0, 'Barbecue', '1544025162-d76694265947', 'Memphis', 'TN', 2, 2400, .20, 3.0, 650, 8, 2013, 33, 'Wood-fired barbecue with regional press, festival wins, and a smoker yard that supplies both pits.', 'The smoker yard produces enough for a third pit today — capacity is literally waiting.'],
+      ['Pearl District Boba', 0, 'Boba & dessert tea', '1558857563-b371033873b8', 'Houston', 'TX', 3, 1950, .26, 3.1, 375, 5, 2018, 21, 'Boba and dessert-tea concept where 60% of tickets come from repeat loyalty members.', 'Loyalty-app heat map shows 4,000 members commuting from one un-served district.'],
+      ['Velvet Hour Wine Bar', 0, 'Wine bar & retail', '1510812431401-41d2bd2722f3', 'Atlanta', 'GA', 2, 1850, .22, 3.0, 550, 7, 2017, 20, 'Neighborhood wine bars with retail bottle shops attached — 34% of revenue is take-home retail.', 'The Beltline\u2019s newest phase opens 2027; the operator has first-look on two corners.'],
+      ['Fern & Fork Bistro', 0, 'Neighborhood bistro', '1552566626-52f8b828add9', 'Richmond', 'VA', 2, 2100, .17, 2.8, 700, 8, 2006, 36, 'Seasonal bistro pair with two decades of operating history and a deep bench of tenured kitchen leadership.', 'A sous-chef-turned-GM is ready to run unit three — the succession plan is built in.'],
+      ['Ironworks Fitness', 1, 'Full-service gyms', '1534438327276-14e5300c3a48', 'Columbus', 'OH', 4, 5200, .24, 3.4, 950, 9, 2009, 86, 'Four full-service clubs with 9,200 members and 92% twelve-month retention on recurring dues.', 'Membership waitlists at two clubs justify a fifth in the northwest suburbs.'],
+      ['Forge Strength Co.', 1, 'Strength studios', '1540497077202-7c8a3999166f', 'Denver', 'CO', 2, 1600, .28, 3.0, 650, 7, 2018, 18, 'Semi-private strength training studios — coaching-led model with a $189 average monthly membership.', 'Coach development program graduates two head-coach candidates per year; unit three has its leader.'],
+      ['Alta Pilates', 1, 'Reformer pilates', '1518611012118-696072aa579a', 'Scottsdale', 'AZ', 3, 2150, .30, 3.3, 400, 6, 2017, 26, 'Reformer pilates studios at 87% class utilization with 400-person waitlists across the valley.', 'The waitlist alone fills 60% of a fourth studio\u2019s classes on day one.'],
+      ['Kneaded Massage & Recovery', 1, 'Massage & recovery', '1544161515-4ab6ce6db874', 'Orlando', 'FL', 3, 2000, .26, 3.1, 425, 6, 2016, 30, 'Membership-based massage and recovery studios where 71% of revenue is recurring.', 'Corporate wellness contracts signed last quarter require a fourth location to service.'],
+      ['Willow Day Spa', 1, 'Day spa', '1540555700478-4be289fbecef', 'Franklin', 'TN', 2, 1900, .24, 3.0, 550, 7, 2011, 25, 'Full-service day spa with 11 treatment rooms per site and bridal parties booked six months out.', 'Nashville proper is un-served — the brand\u2019s bookings already show 30% drive from the city.'],
+      ['Fade District Barbershop', 1, 'Barbershops', '1585747860715-2ba37e788b70', 'Atlanta', 'GA', 3, 1550, .28, 3.0, 375, 5, 2015, 24, 'Appointment-only barbershops with 14 chairs at 91% booked and a house product line with retail margin.', 'Two master barbers are ready to anchor a fourth shop — the chairs will fill from the app.'],
+      ['Lacquer Nail Studio', 1, 'Nail studios', '1604654894610-df63bc536371', 'Plano', 'TX', 3, 1450, .27, 2.9, 350, 5, 2018, 19, 'Design-forward nail studios with a 78% rebooking rate and zero paid marketing to date.', 'Instagram inbound from Frisco has been turned away for a year — the demand is mapped.'],
+      ['Suds Express Car Wash', 2, 'Express car wash', '1520340356584-f9917d1eea6f', 'Knoxville', 'TN', 2, 2900, .38, 3.6, 1400, 11, 2015, 14, 'Express tunnel washes with 2,100 unlimited-plan members across two high-traffic sites.', 'A zoned-and-approved pad site on Kingston Pike is under LOI — shovel-ready.'],
+      ['TrueLine Tire & Auto', 2, 'Tire & auto repair', '1486262715619-67b85e0b08d3', 'Tulsa', 'OK', 3, 3100, .19, 2.9, 900, 9, 2008, 27, 'Tire and light-repair shops with fleet contracts covering 22% of bays and a 16-year local reputation.', 'Fleet customers keep asking for a north-side shop closer to their yards.'],
+      ['Fresh Cycle Laundry', 2, 'Laundromats', '1545173168-9f1947eebb7f', 'San Antonio', 'TX', 3, 1750, .33, 3.2, 800, 9, 2014, 12, 'Modern laundromats with attendants, app payments, and wash-and-fold delivery growing 40% year over year.', 'Delivery routes already pass through the target trade area 40 times a week.'],
+      ['Wag & Wash Pet Grooming', 2, 'Pet grooming', '1548199973-03cce0bbc87b', 'Sarasota', 'FL', 2, 1200, .26, 2.8, 375, 5, 2017, 14, 'Grooming salons booked three weeks out, with membership bathing plans launched last year.', 'A vet group two miles from the target site wants a grooming partner in-building.'],
+      ['Stem & Story Florist', 3, 'Florist & events', '1487530811176-3780de880c2d', 'Athens', 'GA', 2, 1050, .22, 2.7, 300, 4, 2012, 10, 'Event-driven florist with a subscription bouquet program and a university-town wedding pipeline.', 'Wedding venues in a neighboring county route couples here — a satellite studio closes the gap.'],
+      ['Dogwood Books & Coffee', 3, 'Bookstore-café', '1521587760476-6c12a4b040da', 'Decatur', 'GA', 2, 1350, .18, 2.7, 450, 6, 2013, 15, 'Indie bookstore-café hybrid where the events calendar drives weekday evening traffic.', 'Its author-event series sells out — a second room in a bigger market doubles the calendar.'],
+    ];
+    const r25 = (k) => Math.round(k / 25) * 25;
+    const M = (k) => k >= 1000 ? '$' + (Math.round(k / 10) / 100).toFixed(2).replace(/0$/, '') + 'M' : '$' + Math.round(k) + 'K';
+    const HOODS = ['Downtown', 'Midtown', 'Westside', 'Old Town', 'Riverside', 'University District', 'North Loop', 'South End', 'Eastside', 'Uptown'];
+    const W = { 2: [.55, .45], 3: [.4, .33, .27], 4: [.3, .27, .23, .2] };
+    this.L = D.map((d, i) => {
+      const [name, ci, type, uid, city, st, loc, revK, sdePct, mult, buildK, openMo, founded, emp, blurb, growthNote] = d;
+      const sdeK = revK * sdePct;
+      const askK = r25(sdeK * mult);
+      const newSdeK = sdeK * 0.78 / loc;
+      const plusK = r25((sdeK + newSdeK) * (mult + 0.15));
+      const upliftK = plusK - askK;
+      const upliftPct = Math.round((plusK / askK - 1) * 100);
+      const id = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+      const units = W[loc].map((w, k) => ({ name: HOODS[(i * 3 + k * 2) % HOODS.length], opened: String(founded + k * Math.max(1, Math.round((2025 - founded) / loc))), rev: M(revK * w) }));
+      return {
+        id, name, cat: CATS[ci], ci, type, img: U(uid), city, st, loc, openMo, founded, emp,
+        blurb, growthNote, code: 'HG-10' + (41 + i),
+        locWord: ['', '', 'two', 'three', 'four'][loc] || String(loc),
+        nextNum: '#' + (loc + 1),
+        revFmt: M(revK), sdeFmt: M(sdeK), askFmt: M(askK), plusFmt: M(plusK),
+        buildFmt: M(buildK), upliftFmt: M(upliftK), upliftPctFmt: '+' + upliftPct + '%',
+        newSdeFmt: M(newSdeK), multFmt: mult.toFixed(1) + '\u00d7',
+        marginFmt: Math.round(sdePct * 100) + '%', avgUnitFmt: M(revK / loc),
+        meta: city + ', ' + st + ' \u00b7 ' + loc + ' locations',
+        metaShort: type + ' \u00b7 ' + city + ', ' + st,
+        metaLong: type + ' \u00b7 ' + city + ', ' + st + ' \u00b7 ' + loc + ' locations \u00b7 Est. ' + founded,
+        mail: 'mailto:support@joinhomegrown.com?subject=' + encodeURIComponent('Marketplace listing HG-10' + (41 + i) + ' \u2014 ' + name),
+        revK, sdeK, askK, plusK, upliftK, units,
+        open: () => this.nav('l/' + id),
+      };
+    });
+    this._totRevK = this.L.reduce((a, l) => a + l.revK, 0);
+    this._avgUplift = Math.round(this.L.reduce((a, l) => a + (l.plusK / l.askK - 1) * 100, 0) / this.L.length);
+    this._fmtM = M;
+    this._cats = CATS;
+  }
+  nav(h) {
+    const target = '#/' + h;
+    if (location.hash === target) this.applyRoute(); else location.hash = target;
+  }
+  applyRoute() {
+    const h = location.hash || '';
+    let view = 'landing', id = null;
+    if (h.indexOf('#/market') === 0) view = 'market';
+    const m = h.match(/^#\/l\/(.+)$/);
+    if (m && this.L.some(l => l.id === m[1])) { view = 'detail'; id = m[1]; }
+    this.setState({ view, id, plan: 'plus' });
+    window.scrollTo(0, 0);
+  }
+  componentDidMount() {
+    this._onHash = () => this.applyRoute();
+    window.addEventListener('hashchange', this._onHash);
+    if (location.hash) this.applyRoute();
+    document.title = 'Homegrown Marketplace \u2014 Buy a business that comes with its next location';
+    const im = new Image();
+    im.crossOrigin = 'anonymous';
+    im.onload = () => {
+      try {
+        const c = document.createElement('canvas');
+        c.width = im.naturalWidth; c.height = im.naturalHeight;
+        const x = c.getContext('2d');
+        x.drawImage(im, 0, 0);
+        const dt = x.getImageData(0, 0, c.width, c.height);
+        const p = dt.data;
+        let minX = c.width, minY = c.height, maxX = 0, maxY = 0;
+        for (let y = 0; y < c.height; y++) for (let xx = 0; xx < c.width; xx++) {
+          const o = (y * c.width + xx) * 4, r = p[o], g = p[o + 1], b = p[o + 2];
+          if (g > 110 && g > r * 1.35 && g > b * 1.2) {
+            if (xx < minX) minX = xx; if (xx > maxX) maxX = xx;
+            if (y < minY) minY = y; if (y > maxY) maxY = y;
+          } else { p[o + 3] = 0; }
+        }
+        if (maxX <= minX || maxY <= minY) return;
+        x.putImageData(dt, 0, 0);
+        const w = maxX - minX + 1, hgt = maxY - minY + 1;
+        const c2 = document.createElement('canvas');
+        c2.width = w + 8; c2.height = hgt + 8;
+        c2.getContext('2d').drawImage(c, minX, minY, w, hgt, 4, 4, w, hgt);
+        this.setState({ logo: c2.toDataURL('image/png'), logoAr: c2.width / c2.height });
+      } catch (e) { /* fallback wordmark stays */ }
+    };
+    im.src = 'https://framerusercontent.com/assets/nzskOQrE9rqdVVcjqQ90R1Et8.png';
+  }
+  componentWillUnmount() { window.removeEventListener('hashchange', this._onHash); }
+  renderVals() {
+    const s = this.state, M = this._fmtM;
+    const cur = this.L.find(l => l.id === s.id) || this.L[0];
+    const filters = ['All'].concat(this._cats).map(label => {
+      const count = label === 'All' ? this.L.length : this.L.filter(l => l.cat === label).length;
+      const active = s.filter === label;
+      return {
+        label: label + ' (' + count + ')',
+        onClick: () => this.setState({ filter: label }),
+        style: 'cursor:pointer;font-family:Figtree,sans-serif;font-size:13.5px;font-weight:700;padding:9px 16px;border-radius:999px;transition:all .15s ease;' + (active
+          ? 'background:#0B4534;color:#EDF7F0;border:1.5px solid #0B4534'
+          : 'background:#FFFFFF;color:#0B4534;border:1.5px solid #E0D9C7'),
+      };
+    });
+    const visible = s.filter === 'All' ? this.L : this.L.filter(l => l.cat === s.filter);
+    const isPlus = s.plan === 'plus';
+    const mathRows = isPlus ? [
+      { k: 'Asking price \u2014 ' + cur.locWord + ' locations', v: cur.askFmt, vStyle: '' },
+      { k: 'Homegrown buildout advance (est.)', v: '+' + cur.buildFmt + ' funded', vStyle: 'color:#0F8A50' },
+      { k: 'Location ' + cur.nextNum + ' SDE, year one (est.)', v: '+' + cur.newSdeFmt, vStyle: '' },
+      { k: 'Pro-forma value \u2014 ' + (cur.loc + 1) + ' locations', v: cur.plusFmt, vStyle: 'font-size:17px' },
+      { k: 'Value created vs. asking', v: '+' + cur.upliftFmt + ' (' + cur.upliftPctFmt + ')', vStyle: 'color:#0F8A50;font-size:16px' },
+    ] : [
+      { k: 'Asking price', v: cur.askFmt, vStyle: 'font-size:17px' },
+      { k: 'TTM seller discretionary earnings', v: cur.sdeFmt, vStyle: '' },
+      { k: 'Implied multiple', v: cur.multFmt, vStyle: '' },
+      { k: 'What you get', v: cur.locWord + ' locations, as they run today', vStyle: '' },
+    ];
+    const bars = [0.72, 0.86, 1].map((f, i) => ({
+      y: String(2023 + i) + (i === 2 ? ' (TTM)' : ''),
+      v: M(cur.revK * f),
+      style: 'height:' + Math.round(f * 100) + '%;background:' + (i === 2 ? '#20C070' : '#0B4534'),
+    }));
+    return {
+      productName: this.props.productName ?? 'Marketplace',
+      isLanding: s.view === 'landing', isMarket: s.view === 'market', isDetail: s.view === 'detail',
+      logo: s.logo, logoReady: !!s.logo, logoMissing: !s.logo,
+      showVideo: (this.props.heroVideo ?? false), showHeroImg: !(this.props.heroVideo ?? false),
+      showUplift: this.props.showUpliftOnCards ?? true,
+      goHome: () => this.nav(''), goMarket: () => this.nav('market'),
+      goHow: () => this.goSection('how'), goWhy: () => this.goSection('why'), goSellers: () => this.goSection('sellers'),
+      listingCount: this.L.length,
+      totalRevStr: '$' + Math.round(this._totRevK / 1000) + 'M',
+      statBand: [
+        { v: String(this.L.length), k: 'pre-underwritten listings' },
+        { v: '$' + Math.round(this._totRevK / 1000) + 'M', k: 'combined TTM revenue' },
+        { v: '$2M', k: 'max expansion capital, attached at closing' },
+        { v: '+' + this._avgUplift + '%', k: 'avg. day-one value uplift with +1' },
+      ],
+      compareLeft: [
+        'You buy the business exactly as it performs today',
+        'Financing is your problem \u2014 SBA paperwork, 90-day timelines, personal guarantees',
+        'Growth after closing is a hope, not a plan',
+        'Sellers exit at today\u2019s multiple, full stop',
+      ],
+      compareRight: [
+        'You buy the business plus an underwritten, funded next location',
+        'Up to $2M in expansion capital attached at closing \u2014 no PGs, no dilution',
+        'Location +1 opens in roughly 6 months on a proven playbook',
+        'Sellers command a premium for growth a buyer can actually fund',
+      ],
+      steps: [
+        { n: '01', t: 'Browse pre-underwritten listings', d: 'Every business here already cleared Homegrown\u2019s expansion underwriting: 2+ locations, 3+ years operating, profitable, with a repeatable playbook.' },
+        { n: '02', t: 'Buy with confidence', d: 'Standard diligence, plus unit-level financials we\u2019ve already reviewed. Close with your capital, your lender \u2014 or both.' },
+        { n: '03', t: 'Unlock the +1', d: 'At closing, your expansion capital is ready: up to $2M for buildout, FF&E, and tenant improvements on the next location.' },
+        { n: '04', t: 'Open within months', d: 'Repay 1\u20136% of monthly revenue until a fixed cap, over 2\u20134 years. No personal guarantees. Keep every share of what you just bought.' },
+      ],
+      faqs: [
+        { q: 'What is the Homegrown Marketplace?', a: 'A curated marketplace of profitable, multi-location brick-and-mortar businesses for sale. Every listing has already cleared Homegrown\u2019s expansion underwriting \u2014 so the day you close, capital for the next location is ready to deploy.' },
+        { q: 'How does the +1 expansion capital work?', a: 'Homegrown advances up to $2M for buildout, FF&E, and tenant improvements on the new location. You repay 1\u20136% of monthly revenue until a fixed cap is reached \u2014 typically over 2\u20134 years. No personal guarantees, no equity, no daily debits.' },
+        { q: 'Who can buy on the marketplace?', a: 'Operators, search funds, and owner-buyers who pass standard acquisition diligence. If you can run it, we can help you grow it \u2014 the expansion capital transfers with the deal, subject to final underwriting of the new owner\u2019s plan.' },
+        { q: 'Why would a seller list here?', a: 'Because buyers pay more for growth they can actually fund. A 2+ location business listed here is presented the way it was built \u2014 as a platform, not a plateau \u2014 and reaches buyers with expansion capital already attached.' },
+      ],
+      heroFeat: this.L[0],
+      featured: [this.L[0], this.L[17], this.L[24]],
+      filters, visibleListings: visible,
+      countLine: 'Showing ' + visible.length + ' of ' + this.L.length + ' listings \u00b7 all pre-underwritten for +1',
+      cur,
+      stats: [
+        { k: 'REVENUE (TTM)', v: cur.revFmt }, { k: 'SDE', v: cur.sdeFmt }, { k: 'SDE MARGIN', v: cur.marginFmt },
+        { k: 'LOCATIONS', v: String(cur.loc) }, { k: 'AVG UNIT VOLUME', v: cur.avgUnitFmt }, { k: 'EMPLOYEES', v: String(cur.emp) },
+      ],
+      checks: [
+        'Revenue quality & unit-level P&Ls',
+        'Transferable operating playbook',
+        'Manager bench strength',
+        'Market depth for a +1 site',
+        'Buildout budget: ' + cur.buildFmt + ' (est.)',
+        'Expansion capital approved in principle',
+      ],
+      setAsis: () => this.setState({ plan: 'asis' }), setPlus: () => this.setState({ plan: 'plus' }),
+      planAsisStyle: !isPlus ? 'border:2px solid #20C070;box-shadow:0 12px 30px rgba(32,192,112,.25);transform:translateY(-2px)' : 'border:2px solid #E2DCCC;opacity:.82',
+      planPlusStyle: isPlus ? 'outline:3px solid #20C070;outline-offset:2px;box-shadow:0 16px 40px rgba(11,69,52,.35);transform:translateY(-2px)' : 'outline:3px solid transparent;opacity:.85',
+      mathPanelStyle: isPlus ? 'background:#EAF7EE' : 'background:#FFFFFF',
+      mathTitle: isPlus ? 'The +1 math on ' + cur.name : 'The as-is math',
+      mathSub: isPlus ? 'What ownership looks like after Homegrown funds location ' + cur.nextNum + ' \u2014 opening in ~' + cur.openMo + ' months.' : 'A fair deal at market multiple. But the growth is still on you \u2014 and on your own capital.',
+      mathNote: isPlus ? 'Advance repaid as 1\u20136% of monthly revenue to a fixed cap over 2\u20134 years. No personal guarantees, no equity, no daily debits.' : 'Prefer the funded path? Select \u201cBuy + add location\u201d to see the same deal with expansion capital attached.',
+      mathRows, bars,
+      units: cur.units,
+      moreCount: this.L.length - 1,
+    };
+  }
+  logoStyle(h) {
+    const ar = this.state.logoAr || 6;
+    return 'height:' + h + 'px;width:' + Math.round(h * ar) + 'px;background:url(' + this.state.logo + ') center/contain no-repeat';
+  }
+  goSection(id) {
+    const go = () => {
+      const el = document.getElementById(id);
+      if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 70, behavior: 'smooth' });
+    };
+    if (this.state.view !== 'landing') { this.nav(''); setTimeout(go, 120); } else go();
+  }
+}
+</script>
+</body>
+</html>
